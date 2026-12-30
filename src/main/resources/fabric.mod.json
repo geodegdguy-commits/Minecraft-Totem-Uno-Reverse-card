@@ -1,3 +1,24 @@
-{"schemaVersion":1,"id":"unoreverse","version":"1.0.0","name":"UNO Reverse Totem","icon":"icon.png","environment":"client",
- "mixins":["unoreverse.mixins.json"],
- "depends":{"fabricloader":">=0.20.1","minecraft":">=26.4 <26.5","java":">=25","fabric-api":"*"}}
+{
+ "schemaVersion": 1,
+ "id": "unoreverse",
+ "version": "1.1.0",
+ "name": "UNO Reverse Totem",
+ "license": "MIT",
+ "icon": "icon.png",
+ "environment": "client",
+ "mixins": [
+  "unoreverse.mixins.json"
+ ],
+ "depends": {
+  "fabricloader": ">=0.20.1",
+  "minecraft": ">=26.4 <26.5",
+  "java": ">=25",
+  "fabric-api": "*"
+ },
+ "description": "Turns the Totem of Undying into a color-changing Uno card, with a 1% rainbow card on pop.",
+ "contact": {
+  "homepage": "https://github.com/geodegdguy-commits/Minecraft-Totem-Uno-Reverse-card",
+  "issues": "https://github.com/geodegdguy-commits/Minecraft-Totem-Uno-Reverse-card/issues",
+  "sources": "https://github.com/geodegdguy-commits/Minecraft-Totem-Uno-Reverse-card"
+ }
+}
