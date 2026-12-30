@@ -5,5 +5,6 @@ license="All-Rights-Reserved"
 modId="unoreverse"
 version="1.0.0"
 displayName="UNO Reverse Totem"
+logoFile="icon.png"
 [[mixins]]
 config="unoreverse.mixins.json"
