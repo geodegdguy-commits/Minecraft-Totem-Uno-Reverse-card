@@ -6,3 +6,4 @@ Build on GitHub: upload this folder (including .github) to a repo, open Actions,
 
 The jar is in build/libs. Put it in mods/.
 Fabric also needs Fabric API.
+

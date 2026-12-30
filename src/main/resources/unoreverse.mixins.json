@@ -1,1 +1,1 @@
-{"required":true,"package":"dev.unoreverse.mixin","compatibilityLevel":"JAVA_25","client":["TotemPopMixin"],"injectors":{"defaultRequire":1}}
+{"required":true,"package":"dev.unoreverse.mixin","compatibilityLevel":"JAVA_25","client":["TotemPopMixin","TotemModelMixin"],"injectors":{"defaultRequire":1}}
