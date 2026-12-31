@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "id": "unoreverse",
- "version": "1.1.0",
+ "version": "1.1.1",
  "name": "UNO Reverse Totem",
  "license": "MIT",
  "icon": "icon.png",
@@ -11,7 +11,7 @@
  ],
  "depends": {
   "fabricloader": ">=0.20.1",
-  "minecraft": ">=26.4 <26.5",
+  "minecraft": ">=26.3 <26.4",
   "java": ">=25",
   "fabric-api": "*"
  },
