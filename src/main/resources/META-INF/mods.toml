@@ -4,7 +4,7 @@ loaderVersion="[0,)"
 license="MIT"
 [[mods]]
 modId="unoreverse"
-version="1.1.0"
+version="1.1.1"
 description="Turns the Totem of Undying into a color-changing Uno card, with a 1% rainbow card on pop."
 displayURL="https://github.com/geodegdguy-commits/Minecraft-Totem-Uno-Reverse-card"
 displayName="UNO Reverse Totem"
